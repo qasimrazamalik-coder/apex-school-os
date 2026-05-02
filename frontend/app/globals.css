@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f6f8fb;
+  --foreground: #17202a;
+  --panel: #ffffff;
+  --panel-soft: rgba(255, 255, 255, 0.9);
+  --panel-muted: #edf4ff;
+  --muted: #657184;
+  --line: #dfe6ee;
+  --green: #13a673;
+  --blue: #2f6fed;
+  --coral: #ff6b5f;
+  --amber: #f5a623;
+  --navy: #17202a;
+  --navy-invert: #ffffff;
+  --shadow: rgba(31, 48, 72, 0.12);
+}
+
+:root[data-theme="dark"] {
+  --background: #111827;
+  --foreground: #edf2f7;
+  --panel: #182231;
+  --panel-soft: rgba(24, 34, 49, 0.9);
+  --panel-muted: #223047;
+  --muted: #a6b3c4;
+  --line: #2f3d52;
+  --green: #34d399;
+  --blue: #7aa2ff;
+  --coral: #fb7b72;
+  --amber: #fbbf24;
+  --navy: #f8fafc;
+  --navy-invert: #101827;
+  --shadow: rgba(0, 0, 0, 0.34);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.soft-shadow {
+  box-shadow: 0 18px 50px var(--shadow);
+}
+
+.grid-pattern {
+  background-image:
+    linear-gradient(rgba(47, 111, 237, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(47, 111, 237, 0.08) 1px, transparent 1px);
+  background-size: 34px 34px;
+}
+
+:root[data-theme="dark"] .grid-pattern {
+  background-image:
+    linear-gradient(rgba(122, 162, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(122, 162, 255, 0.08) 1px, transparent 1px);
+}
+
+input,
+textarea,
+select {
+  background: var(--panel);
+  color: var(--foreground);
+}
+
+::placeholder {
+  color: var(--muted);
+}
+
+/* Compatibility layer for existing Tailwind utility colors. */
+:root[data-theme="dark"] .bg-white,
+:root[data-theme="dark"] .bg-white\/88,
+:root[data-theme="dark"] .bg-white\/90 {
+  background-color: var(--panel) !important;
+}
+
+:root[data-theme="dark"] .text-\[\#17202a\],
+:root[data-theme="dark"] .text-black {
+  color: var(--foreground) !important;
+}
+
+:root[data-theme="dark"] .text-\[\#657184\] {
+  color: var(--muted) !important;
+}
+
+:root[data-theme="dark"] .border-\[\#dfe6ee\],
+:root[data-theme="dark"] .border-\[\#edf1f5\] {
+  border-color: var(--line) !important;
+}
+
+:root[data-theme="dark"] .bg-\[\#f6f8fb\],
+:root[data-theme="dark"] .hover\:bg-\[\#f6f8fb\]:hover {
+  background-color: var(--background) !important;
+}
+
+:root[data-theme="dark"] .bg-\[\#17202a\] {
+  background-color: #223047 !important;
+}
+
+:root[data-theme="dark"] .hover\:bg-\[\#edf4ff\]:hover {
+  background-color: var(--panel-muted) !important;
+}

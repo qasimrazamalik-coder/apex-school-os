@@ -1,0 +1,9 @@
+<svg width="220" height="56" viewBox="0 0 220 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="56" height="56" rx="14" fill="#17202A"/>
+  <path d="M16 37.5V21.4L28 14L40 21.4V37.5L28 44L16 37.5Z" fill="#2F6FED"/>
+  <path d="M22 25.5L28 21.8L34 25.5V34.2L28 37.5L22 34.2V25.5Z" fill="#F8FAFC"/>
+  <path d="M28 21.8V37.5" stroke="#13A673" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M21.6 25.6L28 29.4L34.4 25.6" stroke="#13A673" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="70" y="25" fill="#17202A" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="800" letter-spacing="0">Apex School</text>
+  <text x="70" y="43" fill="#657184" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="0">Command OS</text>
+</svg>

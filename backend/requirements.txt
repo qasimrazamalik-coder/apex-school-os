@@ -1,0 +1,11 @@
+django
+djangorestframework
+django-cors-headers
+djangorestframework-simplejwt
+python-dotenv
+pillow
+reportlab
+openpyxl
+gunicorn
+whitenoise
+psycopg[binary]
